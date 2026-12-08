@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment 7 - Q6: Real-Time Table Filter</title>
+    <style>
+      body { font-family: Arial, sans-serif; background: #f8fafc; padding: 2rem; }
+      .card { max-width: 600px; margin: 0 auto; background: #fff; padding: 1.5rem 2rem; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+      input { width: 100%; padding: 0.65rem; margin-bottom: 1rem; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box; }
+      table { width: 100%; border-collapse: collapse; }
+      th, td { padding: 0.7rem; text-align: left; border-bottom: 1px solid #e2e8f0; }
+      th { background: #1e293b; color: #fff; }
+      #noResultsMessage { display: none; text-align: center; padding: 1rem; color: #dc2626; font-weight: bold; }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h2>Student Records Filter</h2>
+      <input type="text" id="studentSearch" placeholder="Type name, branch (e.g., CSE), or CGPA..." />
+      <table>
+        <thead>
+          <tr><th>Name</th><th>Branch</th><th>CGPA</th></tr>
+        </thead>
+        <tbody id="studentsTableBody"></tbody>
+      </table>
+      <p id="noResultsMessage">No results found</p>
+    </main>
+    <script src="question6-realtime-table-filter.js"></script>
+  </body>
+</html>

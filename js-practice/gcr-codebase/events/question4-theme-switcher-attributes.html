@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment 7 - Q4: Theme Switcher (setAttribute)</title>
+    <style>
+      body { font-family: Arial, sans-serif; padding: 3rem; transition: all 0.25s ease; }
+      body.theme-light { background: #f8fafc; color: #0f172a; }
+      body.theme-dark { background: #0f172a; color: #f8fafc; }
+      body.theme-blue { background: #1e3a8a; color: #e0f2fe; }
+      .card { max-width: 500px; margin: 0 auto; padding: 2rem; border-radius: 12px; border: 1px solid rgba(148,163,184,0.35); background: rgba(255,255,255,0.08); }
+      .btn-row { display: flex; gap: 0.75rem; margin: 1rem 0; }
+      button { flex: 1; padding: 0.65rem; border: none; border-radius: 6px; font-weight: bold; cursor: pointer; }
+      .btn-light { background: #e2e8f0; color: #0f172a; }
+      .btn-dark { background: #334155; color: #fff; }
+      .btn-blue { background: #3b82f6; color: #fff; }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h2>Theme Switcher (Attribute Manipulation)</h2>
+      <div class="btn-row">
+        <button type="button" class="btn-light" data-select-theme="light">Light</button>
+        <button type="button" class="btn-dark" data-select-theme="dark">Dark</button>
+        <button type="button" class="btn-blue" data-select-theme="blue">Blue</button>
+      </div>
+      <p id="activeThemeStatus"></p>
+    </main>
+    <script src="question4-theme-switcher-attributes.js"></script>
+  </body>
+</html>

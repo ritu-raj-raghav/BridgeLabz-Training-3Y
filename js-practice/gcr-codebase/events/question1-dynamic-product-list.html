@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment 7 - Q1: Dynamic Product List Manager</title>
+    <style>
+      body { font-family: Arial, sans-serif; background: #f1f5f9; padding: 2rem; }
+      .panel { max-width: 520px; margin: 0 auto; background: #fff; padding: 1.5rem 2rem; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+      .add-row { display: flex; gap: 0.5rem; margin-bottom: 1.25rem; }
+      input[type="text"] { flex: 1; padding: 0.55rem; border: 1px solid #cbd5e1; border-radius: 6px; }
+      button { padding: 0.5rem 0.9rem; border: none; border-radius: 6px; cursor: pointer; font-weight: bold; }
+      #addProductBtn { background: #2563eb; color: #fff; }
+      ul { list-style: none; padding: 0; margin: 0; }
+      .product-item { display: flex; justify-content: space-between; align-items: center; padding: 0.7rem; border: 1px solid #e2e8f0; border-radius: 6px; margin-bottom: 0.5rem; gap: 0.5rem; }
+      .inline-edit-input { flex: 1; padding: 0.4rem; border: 2px solid #2563eb; border-radius: 4px; }
+      .btn-edit { background: #f59e0b; color: #fff; }
+      .btn-delete { background: #ef4444; color: #fff; }
+    </style>
+  </head>
+  <body>
+    <main class="panel">
+      <h2>Product List Manager (Event Delegation)</h2>
+      <div class="add-row">
+        <input type="text" id="productInput" placeholder="Enter product name..." />
+        <button type="button" id="addProductBtn">Add Product</button>
+      </div>
+      <ul id="productList"></ul>
+    </main>
+    <script src="question1-dynamic-product-list.js"></script>
+  </body>
+</html>

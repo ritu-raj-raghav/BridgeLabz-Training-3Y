@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment 7 - Q8: Custom Dropdown (Capturing Phase)</title>
+    <style>
+      body { font-family: Arial, sans-serif; background: #f8fafc; padding: 3rem; }
+      .wrapper { max-width: 360px; margin: 0 auto; text-align: center; }
+      #customDropdown { position: relative; display: inline-block; width: 100%; text-align: left; }
+      #dropdownToggleBtn { width: 100%; padding: 0.75rem 1rem; background: #1e293b; color: #fff; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; text-align: left; }
+      #dropdownMenu { display: none; position: absolute; width: 100%; background: #fff; border: 1px solid #cbd5e1; border-radius: 8px; list-style: none; padding: 0.25rem 0; margin: 0.35rem 0 0; box-shadow: 0 8px 20px rgba(0,0,0,0.12); z-index: 10; }
+      .dropdown-option { padding: 0.65rem 1rem; cursor: pointer; }
+      .dropdown-option:hover { background: #e0f2fe; color: #0369a1; }
+    </style>
+  </head>
+  <body>
+    <main class="wrapper">
+      <h2>Custom Dropdown (No &lt;select&gt;)</h2>
+      <div id="customDropdown">
+        <button type="button" id="dropdownToggleBtn" aria-expanded="false">Choose a Technology &#9660;</button>
+        <ul id="dropdownMenu"></ul>
+      </div>
+      <p id="selectedValueLog" style="margin-top: 1.5rem; font-weight: bold;"></p>
+    </main>
+    <script src="question8-custom-dropdown-capturing.js"></script>
+  </body>
+</html>

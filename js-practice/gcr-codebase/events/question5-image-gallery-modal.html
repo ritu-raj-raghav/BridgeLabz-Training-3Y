@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment 7 - Q5: Image Gallery with Modal Preview</title>
+    <style>
+      body { font-family: Arial, sans-serif; background: #f8fafc; padding: 2rem; }
+      h2 { text-align: center; }
+      #galleryGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; max-width: 780px; margin: 1.5rem auto; }
+      .gallery-thumb { width: 100%; border-radius: 10px; cursor: pointer; box-shadow: 0 3px 8px rgba(0,0,0,0.12); transition: transform 0.2s; }
+      .gallery-thumb:hover { transform: scale(1.03); }
+      #modalBackdrop { display: none; position: fixed; inset: 0; background: rgba(15, 23, 42, 0.75); justify-content: center; align-items: center; }
+      #modalContent { background: #fff; padding: 1.25rem; border-radius: 12px; max-width: 620px; width: 90%; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
+      #modalImage { width: 100%; border-radius: 8px; }
+      #closeModalBtn { margin-top: 0.75rem; padding: 0.5rem 1.2rem; background: #ef4444; color: #fff; border: none; border-radius: 6px; cursor: pointer; font-weight: bold; }
+    </style>
+  </head>
+  <body>
+    <h2>Image Gallery (6 Images + Modal Preview)</h2>
+    <section id="galleryGrid"></section>
+
+    <div id="modalBackdrop">
+      <div id="modalContent">
+        <img id="modalImage" src="" alt="" />
+        <h3 id="modalCaption"></h3>
+        <button type="button" id="closeModalBtn">Close</button>
+      </div>
+    </div>
+    <script src="question5-image-gallery-modal.js"></script>
+  </body>
+</html>

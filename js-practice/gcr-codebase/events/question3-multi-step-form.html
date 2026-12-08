@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment 7 - Q3: Multi-Step Form</title>
+    <style>
+      body { font-family: Arial, sans-serif; background: #f1f5f9; padding: 2rem; }
+      .wizard { max-width: 440px; margin: 0 auto; background: #fff; padding: 1.5rem 2rem; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+      label { display: block; font-weight: bold; margin-bottom: 0.4rem; }
+      input { width: 100%; padding: 0.55rem; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box; }
+      .nav-btns { display: flex; justify-content: space-between; margin-top: 1.25rem; }
+      button { padding: 0.55rem 1.1rem; border: none; border-radius: 6px; font-weight: bold; cursor: pointer; }
+      #backBtn { background: #64748b; color: #fff; }
+      #nextBtn { background: #2563eb; color: #fff; margin-left: auto; }
+      #stepError { color: #dc2626; margin-top: 0.6rem; min-height: 1.1rem; font-size: 0.9rem; }
+      #summaryStep { background: #ecfdf5; border: 1px solid #10b981; padding: 1rem; border-radius: 8px; }
+    </style>
+  </head>
+  <body>
+    <main class="wizard">
+      <h2 id="stepIndicator">Step 1 of 3</h2>
+      <div id="step1">
+        <label for="stepName">Step 1: Full Name</label>
+        <input type="text" id="stepName" placeholder="Enter your name" />
+      </div>
+      <div id="step2" style="display:none;">
+        <label for="stepEmail">Step 2: Email Address</label>
+        <input type="email" id="stepEmail" placeholder="example@domain.com" />
+      </div>
+      <div id="step3" style="display:none;">
+        <label for="stepPassword">Step 3: Password (min 6 chars)</label>
+        <input type="password" id="stepPassword" placeholder="Enter password" />
+      </div>
+      <div id="summaryStep" style="display:none;">
+        <p><strong>Name:</strong> <span id="summaryName"></span></p>
+        <p><strong>Email:</strong> <span id="summaryEmail"></span></p>
+        <p><strong>Password:</strong> <span id="summaryPassword"></span></p>
+      </div>
+      <p id="stepError"></p>
+      <div class="nav-btns">
+        <button type="button" id="backBtn">Back</button>
+        <button type="button" id="nextBtn">Next</button>
+      </div>
+    </main>
+    <script src="question3-multi-step-form.js"></script>
+  </body>
+</html>

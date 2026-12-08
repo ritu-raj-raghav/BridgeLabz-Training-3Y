@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment 7 - Q9: Form Submit Blocker</title>
+    <style>
+      body { font-family: Arial, sans-serif; background: #f8fafc; padding: 2rem; }
+      .card { max-width: 430px; margin: 0 auto; background: #fff; padding: 1.5rem 2rem; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+      label { display: block; font-weight: bold; margin-top: 0.75rem; margin-bottom: 0.25rem; }
+      input { width: 100%; padding: 0.55rem; border: 2px solid #cbd5e1; border-radius: 6px; box-sizing: border-box; }
+      small { display: block; color: #dc2626; min-height: 1rem; margin-top: 0.2rem; }
+      button { width: 100%; margin-top: 1rem; padding: 0.7rem; background: #2563eb; color: #fff; border: none; border-radius: 6px; font-weight: bold; cursor: pointer; }
+      #submitSuccess { margin-top: 1rem; font-weight: bold; text-align: center; }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h2>Signup Form (Submit Blocker &amp; Live Errors)</h2>
+      <form id="signupForm" novalidate>
+        <label for="nameInput">Name (required)</label>
+        <input type="text" id="nameInput" placeholder="Enter your name" />
+        <small id="nameErr"></small>
+
+        <label for="emailInput">Email (must contain @)</label>
+        <input type="email" id="emailInput" placeholder="example@domain.com" />
+        <small id="emailErr"></small>
+
+        <label for="passwordInput">Password (min 6 chars)</label>
+        <input type="password" id="passwordInput" placeholder="Enter password" />
+        <small id="passwordErr"></small>
+
+        <button type="submit">Submit Form</button>
+      </form>
+      <p id="submitSuccess"></p>
+    </main>
+    <script src="question9-form-submit-blocker.js"></script>
+  </body>
+</html>
