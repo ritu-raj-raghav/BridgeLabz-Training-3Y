@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment 4 - Q7: Login Form Validation</title>
+    <style>
+      body { font-family: Arial, sans-serif; background: #eef2ff; padding: 2rem; }
+      .login-card { max-width: 420px; margin: 0 auto; background: #fff; padding: 1.5rem 2rem; border-radius: 10px; box-shadow: 0 4px 14px rgba(0,0,0,0.08); }
+      label { display: block; font-weight: bold; margin: 0.75rem 0 0.25rem; }
+      input { width: 100%; padding: 0.55rem; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box; }
+      button { width: 100%; margin-top: 1rem; padding: 0.7rem; background: #1d4ed8; color: #fff; border: none; border-radius: 6px; font-weight: bold; cursor: pointer; }
+      #loginFeedback { margin-top: 1rem; }
+    </style>
+  </head>
+  <body>
+    <main class="login-card">
+      <h2>Account Login</h2>
+      <form id="loginForm" novalidate>
+        <label for="username">Username (min 5 chars)</label>
+        <input type="text" id="username" placeholder="Enter username" />
+        <label for="password">Password (min 8 chars, upper, lower, number, special)</label>
+        <input type="password" id="password" placeholder="Enter strong password" />
+        <button type="submit">Sign In</button>
+      </form>
+      <div id="loginFeedback"></div>
+    </main>
+    <script src="question7-login-form-validation.js"></script>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment 4 - Q8: Dynamic Object Updater</title>
+    <style>
+      body { font-family: Arial, sans-serif; background: #f1f5f9; padding: 2rem; }
+      .card { max-width: 440px; margin: 0 auto; background: #fff; padding: 1.5rem 2rem; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+      label { display: block; font-weight: bold; margin: 0.75rem 0 0.25rem; }
+      input { width: 100%; padding: 0.55rem; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box; }
+      button { width: 100%; margin-top: 1rem; padding: 0.7rem; background: #059669; color: #fff; border: none; border-radius: 6px; font-weight: bold; cursor: pointer; }
+      #updatedUserDisplay { margin-top: 1.25rem; }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h2>Edit User Profile (Live Object Updater)</h2>
+      <form id="userEditForm">
+        <label for="editName">Name</label>
+        <input type="text" id="editName" required />
+        <label for="editEmail">Email</label>
+        <input type="email" id="editEmail" required />
+        <label for="editAge">Age</label>
+        <input type="number" id="editAge" min="1" required />
+        <button type="submit">Update User Object</button>
+      </form>
+      <h3>Live DOM User Object View:</h3>
+      <div id="updatedUserDisplay"></div>
+    </main>
+    <script src="question8-dynamic-object-updater.js"></script>
+  </body>
+</html>

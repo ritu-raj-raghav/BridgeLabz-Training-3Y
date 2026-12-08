@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment 4 - Q5: Movie Ticket Booking</title>
+    <style>
+      body { font-family: Arial, sans-serif; background: #f3f4f6; padding: 2rem; }
+      .box { max-width: 450px; margin: 0 auto; background: #fff; padding: 1.5rem 2rem; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+      label { display: block; font-weight: bold; margin: 0.75rem 0 0.25rem; }
+      input { width: 100%; padding: 0.55rem; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box; }
+      button { width: 100%; margin-top: 1rem; padding: 0.7rem; background: #7c3aed; color: #fff; border: none; border-radius: 6px; font-weight: bold; cursor: pointer; }
+      #ticketDetails { margin-top: 1rem; }
+    </style>
+  </head>
+  <body>
+    <main class="box">
+      <h2>Movie Ticket Booking</h2>
+      <form id="bookingForm" novalidate>
+        <label for="viewerName">Name (Alphabets only)</label>
+        <input type="text" id="viewerName" placeholder="e.g., Priya Nair" />
+        <label for="viewerEmail">Email</label>
+        <input type="email" id="viewerEmail" placeholder="priya@example.com" />
+        <label for="seatCount">Seats (1 to 10)</label>
+        <input type="number" id="seatCount" min="1" max="10" placeholder="2" />
+        <button type="submit">Book Tickets</button>
+      </form>
+      <div id="ticketDetails"></div>
+    </main>
+    <script src="question5-movie-ticket-booking.js"></script>
+  </body>
+</html>
